@@ -1,0 +1,354 @@
+﻿ad,kategori,lat,lon,bugun,EV,RP,secilme_sayisi,P
+Boğaziçi Üniversitesi Güney Yerleşkesi,universite,41.083361,29.050988,0,0,1,1,200
+Boğaziçi Üniversitesi Kuzey Yerleşkesi,universite,41.086916,29.044324,1,0,0,0,200
+Boğaziçi Üniversitesi Hisar Kampüs,universite,41.089015,29.050995,0,0,1,1,200
+Sabancı Üniversitesi,universite,40.892977,29.378936,1,1,1,1,200
+Yeditepe Üniversitesi,universite,40.971374,29.150447,1,0,1,1,200
+Viaport Outlet Avm,avm,40.937642,29.324712,1,1,1,1,200
+İsimsiz,hastane,41.084095,29.053221,1,0,1,1,200
+Boğaziçi Üniversitesi Sarıtepe Yerleşkesi,universite,41.240255,29.006759,1,0,0,0,200
+Spotçular Çarşısı,avm,41.026359,28.619109,1,0,1,1,200
+Gazi Parkı Otoparkı,otopark,41.095089,28.90185,1,1,0,0,200
+Anadolu Sağlık Merkezi,hastane,40.81803,29.352876,1,1,1,1,200
+Gebze Teknik Üniversitesi,universite,40.811447,29.356273,1,1,1,1,200
+Esenyurt Devlet Hastanesi (Ek Binası),hastane,41.032503,28.683015,0,0,1,1,200
+Eskule AVM,avm,41.034418,28.680803,1,1,1,1,200
+Okan Üniversitesi,universite,40.951847,29.390425,1,0,0,0,200
+Piri Reis Üniversitesi Hazırlık Kampüsü,universite,40.826395,29.322416,0,0,1,1,200
+Novartis Kurtköy - Otopark,otopark,40.936333,29.321381,0,1,1,1,200
+Yönetim Binası Otopark,otopark,40.937551,29.320582,0,1,1,1,200
+Toki İş Merkezi,avm,40.859913,29.371609,1,1,1,1,200
+Vialand Alışveriş Merkezi,avm,41.07411,28.923166,0,1,0,0,200
+Omsan Lojistik Orhanlı Park Sahası,otopark,40.912555,29.352007,1,0,0,0,200
+Medeniyet Üniversitesi Orhanlı Kampüsü,universite,40.925446,29.345476,1,1,1,1,200
+Çayırova Semt Polikliniği,hastane,40.825121,29.384006,1,0,1,1,200
+Kadıköy Belediyesi Ek Hizmet Biansı,otopark,40.979674,29.128578,0,1,0,0,200
+MİSSTANBUL AVM,avm,41.093017,28.805627,0,1,0,0,200
+İspark - Miniatürk,otopark,41.058442,28.949373,1,0,0,0,200
+Forum İstanbul Alışveriş ve Yaşam Merkezi,avm,41.046855,28.897651,1,0,1,1,200
+Özel Ataşehir Hastanesi,hastane,40.986082,29.175636,1,0,0,0,200
+Arnavutköy Devlet Hastanesi,hastane,41.177606,28.746928,0,1,0,0,200
+Karadeniz Otopark,otopark,41.071248,28.884506,0,1,0,0,200
+Or-Ayahim Özel Balat Hastanesi,hastane,41.038504,28.945609,1,0,0,0,200
+"Koçoğulları Otopark, Oto Yıkama",otopark,40.967485,29.262252,0,0,1,1,200
+Axis İstanbul,avm,41.035366,28.920891,0,1,0,0,200
+Medipol Mega Hastaneler Kompleksi,hastane,41.058232,28.843386,0,1,0,0,200
+Pendorya AVM,avm,40.866141,29.275127,0,1,0,0,200
+Bayrampaşa Devlet Hastanesi,hastane,41.04202,28.902067,0,1,0,0,200
+Kaynarca Devlet Hastanesi,hastane,40.873453,29.25325,1,0,0,0,200
+Pendik Hospital,hastane,40.883569,29.244356,0,1,0,0,200
+Bahat Özel Hastanesi,hastane,41.106122,28.860323,1,1,1,1,200
+Park216 2.El Oto Satış,otopark,40.997177,29.275263,1,1,1,1,200
+Gaziosmanpaşa Fizik Tedavi Rehabilitasyon Eğitim ve Araştırma Hastanesi,hastane,41.089079,28.908326,1,0,1,1,200
+Medipol Üniversitesi Kavacık Güney Yerleşkesi,universite,41.086853,29.088949,1,1,1,1,200
+Home City Mobilya ve Dekorasyon Alışveriş Merkezi,avm,40.887302,29.324761,1,1,1,1,200
+MOPAŞ,avm,40.811791,29.370672,1,1,1,1,200
+Gedik Üniversitesi Aydınlı Yerleşkesi,universite,40.87367,29.333136,1,1,1,1,200
+Etçii,otopark,40.861942,29.323447,0,1,1,1,200
+Öz Emniyet Yediemin Otoparkı,otopark,40.86294,29.323796,1,1,1,1,200
+Okan Üniversitesi Diş Hastanesi,hastane,40.859123,29.301704,1,0,0,0,200
+Cars,otopark,41.101906,29.290514,1,0,1,1,200
+Tır Parkı,otopark,41.10292,29.290354,0,1,0,0,200
+Trucks,otopark,41.101711,29.289731,1,1,1,1,200
+Araba Parkı,otopark,41.1025,29.291302,0,1,1,1,200
+Bi Mola Ömerli Tesisleri Otoparkı 1,otopark,41.089181,29.286752,0,1,1,1,200
+Cars,otopark,41.089937,29.286551,1,1,1,1,200
+Bi Mola Ömerli Tesisleri Otoparkı 2,otopark,41.090541,29.287244,0,1,0,0,200
+Trucks,otopark,41.090922,29.287422,0,1,1,1,200
+Bi Mola Ömerli Tesisleri Tır Parkı,otopark,41.091578,29.287668,0,0,1,1,200
+Tuzla Termal Tesisleri,hastane,40.844869,29.294649,1,0,0,0,200
+Özel Gisbir Hastanesi,hastane,40.847634,29.294415,1,0,0,0,200
+Biz Cevahir Haliç AVM,avm,41.075767,28.945226,0,1,1,1,200
+Esenler Modern ve Kapalı Pazar Yeri,avm,41.036974,28.886649,1,1,0,0,200
+Şeyhli Mahallesi Otoparkı,otopark,40.913749,29.286161,1,1,0,0,200
+Ekspres Park P+R,otopark,40.930304,29.325292,1,0,1,1,200
+Yediemin Otoparkı,otopark,40.942054,29.308996,0,1,0,0,200
+İlçe Milli Eğitim Otoparkı,otopark,40.86987,29.272719,1,1,0,0,200
+Gedik Üniversitesi Pendik Eğitim Kampüsü,universite,40.902391,29.276262,0,0,1,1,200
+Marmara Üniversitesi Mehmet Genç Yerleşkesi,universite,40.905443,29.155891,1,0,0,0,200
+Özel Medicine Hospital Güneşli,hastane,41.030151,28.838502,0,1,0,0,200
+Hasan Doğan Spor Kompleksi,otopark,41.01835,28.847961,0,1,0,0,200
+Terasium AVM,avm,41.108637,28.802891,0,1,0,0,200
+Özel Avrupa Tıp Merkezi,hastane,41.025705,28.685186,1,0,1,1,200
+Eyüp Park Residence AVM,avm,41.080301,28.927154,1,0,1,1,200
+Mehmet Remzi Önecek Aile Sağlığı Merkezi,hastane,41.040604,28.6714,1,0,0,0,200
+Sultanbeyli Katlı Otoparkı,otopark,40.966022,29.266373,0,1,0,0,200
+İSPARK,otopark,41.088042,28.944526,1,1,1,1,200
+Piri Reis Üniversitesi Otoparkı,otopark,40.826954,29.323194,0,1,1,1,200
+İsimsiz,avm,41.088612,28.903506,0,1,0,0,200
+İETT Yenimahalle Metro Otobüs Peronları,otopark,41.040312,28.836031,0,1,0,0,200
+Metronom Avm,avm,41.104189,28.803461,0,1,0,0,200
+Başak Center,avm,41.097665,28.80522,1,0,0,0,200
+İstanbul Çarşı,avm,41.100669,28.810187,1,1,1,1,200
+Sultangazi Haseki Eğitim ve Araştırma Hastanesi,hastane,41.104748,28.87312,0,1,0,0,200
+Sultanbeyli Devlet Hastanesi,hastane,40.985375,29.283711,1,0,1,1,200
+Sarıyer Hamidiye Etfal Eğitim ve Araştırma Hastanesi,hastane,41.157815,29.027561,1,0,1,1,200
+İstanbul Üniversitesi-Cerrahpaşa Bahçeköy Yerleşkesi,universite,41.174666,28.991741,1,1,1,1,200
+Vega AVM,avm,41.092843,28.903501,0,1,0,0,200
+Otopark Meydanı,otopark,40.827311,29.3194,0,1,0,0,200
+Medistanbul Hastanesi,hastane,41.09279,28.904795,0,1,0,0,200
+İstanbul Havalimanı Cami Otoparkı,otopark,41.252144,28.745801,1,0,1,1,200
+TIR Bekleme Yeri,otopark,41.075803,28.51116,1,1,1,1,200
+Kayıkçıoğlu TIR Parkı,otopark,41.078766,28.503387,1,1,1,1,200
+Muratbey TIR Parkı,otopark,41.087864,28.501354,1,1,1,1,200
+Haliç Üniversitesi,universite,41.088427,28.95176,1,1,1,1,200
+İsimsiz,hastane,40.982077,29.221955,1,1,0,0,200
+Deniz Otopark,otopark,41.027728,28.668566,1,0,0,0,200
+Rami Sosyete Pazarı,otopark,41.048332,28.918619,0,1,0,0,200
+İSPARK,otopark,41.085926,29.056991,0,1,0,0,200
+İSPARK,otopark,41.107368,29.057843,0,1,0,0,200
+Tır Otoparkı,otopark,40.828848,29.3282,1,0,1,1,200
+İstanbul Arel Üniversitesi Tepekent Kemal Gözükara Yerleşkesi,universite,41.054862,28.500504,1,0,1,1,200
+İSPARK,otopark,40.972121,28.714203,1,0,0,0,200
+Özel Esencan Hastanesi,hastane,41.033385,28.676544,1,1,1,1,200
+Ataşlar Tır Parkı,otopark,41.063015,28.531277,1,1,1,1,200
+Otopark Meydanı,otopark,40.828082,29.319969,0,0,1,1,200
+Kemerburgaz Kent Ormanı Etkinlik Alanı,otopark,41.157188,28.890747,1,0,1,1,200
+Tuzla Ağız ve Diş Sağlığı Polikliniği,hastane,40.823699,29.353906,1,1,1,1,200
+Aktif International Hastanesi Bahçelievler,hastane,41.007167,28.869588,1,0,0,0,200
+Başakşehir Devlet Hastanesi,hastane,41.1185,28.808689,0,1,1,1,200
+Medipol Üniversitesi Esenler Hastanesi,hastane,41.051259,28.866294,0,1,0,0,200
+Medipol Üniversitesi Esenler Hastanesi,hastane,41.051388,28.866198,0,0,1,1,200
+Avicenna Hastanesi,hastane,41.040833,28.88102,0,1,0,0,200
+Esenler Kadın Doğum ve Çocuk Hastalıkları Hastanesi,hastane,41.055978,28.869111,1,0,0,0,200
+Marmara Üniversitesi Bahçelievler Kampüsü,universite,40.99748,28.868246,1,0,0,0,200
+İstanbul Havalimanı Açık Otoparkı,otopark,41.256334,28.741917,1,1,1,1,200
+Özel Florya Hastanesi,hastane,40.979951,28.747596,1,1,1,1,200
+Avcılar Murat Kölük Devlet Hastanesi,hastane,40.984753,28.73128,0,0,1,1,200
+OC Personel Otoparkı,otopark,41.250734,28.718132,1,1,1,1,200
+Esenler Kadın Doğum Hastanesi,hastane,41.055807,28.869139,0,1,0,0,200
+Askerlik Şubesi Otoparkı,otopark,40.982303,28.756566,1,0,1,1,200
+Atatürk Mahallesi Otopark Alanı,otopark,41.013708,29.231724,1,0,0,0,200
+İsimsiz,hastane,40.831247,29.424543,0,0,1,1,200
+İSPARK,otopark,41.094819,28.970461,1,0,1,1,200
+Piramit Çarşı,avm,41.108509,28.809562,0,1,1,1,200
+Land Park Hotel,otopark,40.980057,28.730291,1,0,1,1,200
+Baltalimanı Hastanesi,hastane,41.096409,29.053561,0,1,0,0,200
+Koç Üniversitesi,universite,41.206061,29.073642,1,0,0,0,200
+Samandıra Otopark Alanı,otopark,40.984262,29.232427,1,0,0,0,200
+İsimsiz,benzin_istasyonu,40.861993,29.387504,1,0,1,1,200
+İsimsiz,benzin_istasyonu,40.873376,29.408154,0,0,1,1,200
+Türkiye Petrolleri,benzin_istasyonu,40.898828,29.369215,1,0,1,1,200
+BP,benzin_istasyonu,40.865717,29.378324,1,0,0,0,200
+Özel Bağcılar Tekden Hastanesi,hastane,41.047967,28.844994,0,1,0,0,200
+İsimsiz,benzin_istasyonu,40.835841,29.323905,1,1,1,1,200
+Alataş Polikliniği,hastane,41.034715,28.680697,0,1,1,1,200
+BP,benzin_istasyonu,41.060183,28.688489,0,1,1,1,200
+Alibey Hastanesi,hastane,41.078999,28.927065,1,1,1,1,200
+Petrol Ofisi,benzin_istasyonu,40.893878,29.355099,1,1,1,1,200
+Petrol Ofisi,benzin_istasyonu,41.101313,29.29013,0,1,1,1,200
+Shell,benzin_istasyonu,41.092065,29.287845,1,1,1,1,200
+Cadde AVM,avm,41.015486,29.130869,1,0,0,0,200
+Opet Sultanbeyli,benzin_istasyonu,40.9612,29.282842,1,1,1,1,200
+Opet Pendik,benzin_istasyonu,40.909371,29.295164,0,1,0,0,200
+Opet Bağcılar,benzin_istasyonu,41.054721,28.840575,1,0,0,0,200
+Opet,benzin_istasyonu,41.023118,28.686603,0,1,0,0,200
+Shell,benzin_istasyonu,40.905341,29.285377,0,1,1,1,200
+Opet Esenler Fevzi Çakmak,benzin_istasyonu,41.049077,28.876809,0,1,0,0,200
+Opet Bağcılar,benzin_istasyonu,41.0477,28.859748,0,0,1,1,200
+Opet Sultangazi,benzin_istasyonu,41.131936,28.826931,1,0,1,1,200
+Petrol Ofisi,benzin_istasyonu,40.906774,29.252756,0,1,0,0,200
+Opet İkitelli,benzin_istasyonu,41.060352,28.78946,1,0,0,0,200
+Opet Çekmeköy,benzin_istasyonu,41.109934,29.310702,1,1,1,1,200
+Opet Gebze,benzin_istasyonu,40.804895,29.367133,1,1,1,1,200
+Opet Tuzla,benzin_istasyonu,40.866335,29.334807,1,1,1,1,200
+Opet Pendik,benzin_istasyonu,40.859498,29.281546,1,0,0,0,200
+Opet Islah Petrol,benzin_istasyonu,41.205103,28.728262,1,0,1,1,200
+Opet Tuzla,benzin_istasyonu,40.883978,29.349287,1,1,1,1,200
+Opet Sancaktepe,benzin_istasyonu,40.9776,29.220607,1,0,0,0,200
+Opet,benzin_istasyonu,40.886559,29.241896,1,0,0,0,200
+Opet Bağcılar,benzin_istasyonu,41.027511,28.857421,1,0,0,0,200
+Opet,benzin_istasyonu,40.904372,29.278693,0,0,1,1,200
+Total,benzin_istasyonu,40.907962,29.293373,1,0,0,0,200
+Opet,benzin_istasyonu,40.824074,29.351989,1,1,1,1,200
+İsimsiz,benzin_istasyonu,40.817186,29.362553,1,1,1,1,200
+İsimsiz,benzin_istasyonu,40.823486,29.432576,1,1,1,1,200
+İsimsiz,benzin_istasyonu,40.965013,29.272035,0,1,1,1,200
+İsimsiz,benzin_istasyonu,41.033412,28.851395,0,0,1,1,200
+İsimsiz,benzin_istasyonu,41.036774,28.852891,1,1,1,1,200
+İspark,otopark,41.030246,29.225018,0,0,1,1,200
+İspark,otopark,40.985317,29.229959,0,1,0,0,200
+İspark,otopark,40.984806,29.230136,1,0,0,0,200
+İspark,otopark,40.887436,29.261759,0,1,0,0,200
+İspark Yakacık Zemin Altı Otoparkı,otopark,40.918651,29.225023,1,0,0,0,200
+İspark,otopark,40.876257,29.231775,1,0,0,0,200
+Shell,benzin_istasyonu,41.054845,28.875901,1,1,1,1,200
+Özel Akgün Tem Hastanesi,hastane,41.061416,28.801625,1,0,0,0,200
+İsimsiz,benzin_istasyonu,41.033828,28.680141,1,0,1,1,200
+İsimsiz,benzin_istasyonu,40.850425,29.406893,1,0,1,1,200
+İsimsiz,benzin_istasyonu,40.856938,29.397799,1,1,1,1,200
+İsimsiz,benzin_istasyonu,40.86221,29.388516,1,0,1,1,200
+İsimsiz,benzin_istasyonu,40.863432,29.390956,1,0,1,1,200
+Aytepe petrol,benzin_istasyonu,40.899745,29.351164,0,0,1,1,200
+Shell,benzin_istasyonu,40.898628,29.259682,1,0,0,0,200
+İsimsiz,benzin_istasyonu,40.800637,29.387979,0,1,1,1,200
+İsimsiz,benzin_istasyonu,40.808046,29.378263,1,1,1,1,200
+İsimsiz,benzin_istasyonu,40.811886,29.373248,1,1,1,1,200
+Petrol Ofisi,benzin_istasyonu,40.817707,29.366839,1,1,1,1,200
+Aytemiz,benzin_istasyonu,40.809922,29.369965,0,1,1,1,200
+Petrol Ofisi,benzin_istasyonu,41.043771,29.279197,1,0,0,0,200
+İsimsiz,benzin_istasyonu,40.96956,29.22016,1,0,0,0,200
+Opet,benzin_istasyonu,40.986969,29.226105,0,1,0,0,200
+İsimsiz,benzin_istasyonu,41.028532,28.846468,0,1,0,0,200
+İsimsiz,benzin_istasyonu,41.041794,28.849795,1,1,1,1,200
+Güney Hastanesi,hastane,41.043727,28.879674,1,1,0,0,200
+İsimsiz,benzin_istasyonu,41.042365,28.676434,1,0,1,1,200
+Çakırağa Otopark,otopark,41.032756,28.939641,0,1,0,0,200
+Total,benzin_istasyonu,41.028617,28.936964,0,1,0,0,200
+Fatih Ucuzluk Pazarı,avm,41.028854,28.944899,1,0,0,0,200
+İsimsiz,benzin_istasyonu,41.050239,28.859229,0,1,0,0,200
+İsimsiz,benzin_istasyonu,41.052208,28.858159,0,0,1,1,200
+Shell,benzin_istasyonu,40.960535,29.291623,0,1,1,1,200
+Bağcılar Eğitim ve Araştırma Hastanesi,hastane,41.030132,28.87124,0,0,1,1,200
+Confident,avm,41.105444,28.861258,0,0,1,1,200
+Showland,avm,41.106183,28.860859,0,1,0,0,200
+Özel gop Yaşam Diyaliz Merkezi,hastane,41.104908,28.864533,0,1,1,1,200
+Oruklar Avm,avm,40.952993,29.269555,1,0,0,0,200
+Yağmur Kırtasiye,avm,40.973945,29.275698,0,1,0,0,200
+Hakmar,avm,40.956283,29.272002,1,1,0,0,200
+guvendir zuccaciye,avm,40.952322,29.282152,0,0,1,1,200
+Petrol Ofisi,benzin_istasyonu,40.942489,29.302036,0,0,1,1,200
+Güleryüz,avm,40.95366,29.282093,0,1,1,1,200
+Ev center,avm,40.966679,29.268874,0,1,0,0,200
+Aytemiz,benzin_istasyonu,40.964362,29.274247,0,1,0,0,200
+Lukoil,benzin_istasyonu,40.942255,29.30125,0,1,0,0,200
+Besa petlıine,benzin_istasyonu,40.855484,29.367886,1,1,1,1,200
+Petrol Ofisi,benzin_istasyonu,41.039694,29.234538,1,0,0,0,200
+Total,benzin_istasyonu,41.152861,28.787533,1,1,1,1,200
+Saygı Hastanesi Ayak Sağlığı Birimi,hastane,40.969457,29.257738,0,0,1,1,200
+Hakmar,avm,40.965025,29.277633,0,1,0,0,200
+Onex,benzin_istasyonu,40.964367,29.281366,0,0,1,1,200
+klasoto aksesuar,otopark,40.950799,29.299666,0,0,1,1,200
+Bulvar girişi,benzin_istasyonu,40.941934,29.30161,1,0,0,0,200
+Akşamsettin,benzin_istasyonu,40.948057,29.299675,1,0,1,1,200
+Yedikapi endüstriyel ürünler,avm,40.945425,29.300332,0,1,1,1,200
+total Emkar petrol sanayi karsì,benzin_istasyonu,40.951119,29.297615,1,0,0,0,200
+TP - Türkiye Petrolleri,benzin_istasyonu,40.963835,29.284465,1,0,1,1,200
+İsimsiz,benzin_istasyonu,40.859451,29.377281,1,1,1,1,200
+İsimsiz,benzin_istasyonu,41.172155,28.502689,1,1,1,1,200
+T.C. Sağlık Bakanlığı İstanbul Tacirler Eğitim Vakfı Sultanbeyli İlçe Devlet Hastanesi Merkez Polikliniği,hastane,40.963683,29.265783,0,1,0,0,200
+Ersoy Hastanesi,hastane,40.966572,29.269404,0,1,0,0,200
+2. Matbaacılar Sitesi,avm,41.03639,28.9216,1,0,0,0,200
+LEVENT OTOPARK,otopark,40.99086,28.908536,1,0,0,0,200
+ÖRNEK,avm,41.046231,28.859789,0,1,0,0,200
+MEDILIFE HASTANESİ,hastane,41.048796,28.859508,0,1,0,0,200
+Özel Hospitalist Hastanesi,hastane,41.034583,28.855088,0,0,1,1,200
+Total Bağcılar-2,benzin_istasyonu,41.028337,28.856824,0,1,0,0,200
+İsimsiz,benzin_istasyonu,41.136584,28.623049,0,1,1,1,200
+BP-Artı Kurumsal Kart Ve Petrol,benzin_istasyonu,41.12348,28.624891,1,0,1,1,200
+İsimsiz,benzin_istasyonu,41.117318,28.628269,0,1,1,1,200
+TotalEnergies,benzin_istasyonu,41.117478,28.629389,1,1,1,1,200
+İsimsiz,benzin_istasyonu,41.022235,28.701118,0,1,0,0,200
+Türkiye Petrolleri,benzin_istasyonu,41.083438,28.948799,1,1,1,1,200
+Gaziosmanpaşa Özel Başarı Hastanesi,hastane,41.079753,28.906681,0,0,1,1,200
+Shell,benzin_istasyonu,40.881172,29.345129,0,1,1,1,200
+İsimsiz,benzin_istasyonu,40.824861,29.413898,1,1,1,1,200
+İloil,benzin_istasyonu,41.181377,28.744812,1,0,0,0,200
+Petrol Ofisi,benzin_istasyonu,41.181995,28.742925,0,0,1,1,200
+Nur Otopark,otopark,41.070623,28.911324,1,0,0,0,200
+İsimsiz,hastane,41.073211,28.903253,1,1,0,0,200
+Opet,benzin_istasyonu,41.15117,28.787784,1,0,1,1,200
+Shell,benzin_istasyonu,40.865298,29.379763,1,0,1,1,200
+İsimsiz,benzin_istasyonu,41.014314,28.832104,1,0,0,0,200
+İstanbullu OSGB,hastane,41.080051,28.805901,1,0,0,0,200
+İsimsiz,benzin_istasyonu,40.989431,29.195367,1,0,0,0,200
+Petrol Ofisi,benzin_istasyonu,40.927493,29.346924,1,0,1,1,200
+İsimsiz,benzin_istasyonu,40.928842,29.439591,1,0,0,0,200
+clas petrol,benzin_istasyonu,40.814657,29.374001,1,0,1,1,200
+Teco,benzin_istasyonu,41.030641,28.682598,1,0,1,1,200
+Petrol Ofisi,benzin_istasyonu,40.939393,29.317263,0,0,1,1,200
+İsimsiz,benzin_istasyonu,40.9816,29.221505,1,0,0,0,200
+Sağlık Ocağı,hastane,41.01681,28.604195,1,0,0,0,200
+İstanbul Üniversitesi Tıp Fakültesi Hastanesi,hastane,41.016863,28.93396,1,0,0,0,200
+İSPARK,otopark,41.008305,28.872997,1,0,0,0,200
+Opet Gebze,benzin_istasyonu,40.819744,29.444592,1,0,1,1,200
+Shell,benzin_istasyonu,40.880669,29.255162,1,0,0,0,200
+Opet Tuzla,benzin_istasyonu,40.931674,29.338955,1,0,1,1,200
+İsimsiz,benzin_istasyonu,41.179146,28.703004,1,0,1,1,200
+Sonsuz Nakliyat & TIR Parkı,otopark,41.123823,28.619953,1,0,1,1,200
+Özel Bilge Hastanesi,hastane,41.069542,28.907384,1,0,1,1,200
+Shell,benzin_istasyonu,40.871259,29.331477,0,1,1,1,200
+İsimsiz,benzin_istasyonu,41.042537,28.846634,0,1,0,0,200
+Opet Çayırova,benzin_istasyonu,40.860375,29.386396,0,0,1,1,200
+Shell Büyükçekmece Ulus,benzin_istasyonu,41.025857,28.556517,1,0,0,0,200
+İsimsiz,benzin_istasyonu,40.813044,29.368446,1,1,1,1,200
+Bpet Kübra PEtrol,benzin_istasyonu,40.814681,29.372105,1,1,1,1,200
+Opet Çayırova,benzin_istasyonu,40.836599,29.406053,1,1,1,1,200
+BP,benzin_istasyonu,40.935843,29.36114,0,1,0,0,200
+Shell,benzin_istasyonu,40.940562,29.369872,0,1,0,0,200
+Petrol Ofisi,benzin_istasyonu,40.942644,29.373383,0,0,1,1,200
+Opet,benzin_istasyonu,40.928386,29.436014,0,1,1,1,200
+Lukoil,benzin_istasyonu,40.944586,29.388024,1,0,1,1,200
+TotalEnergies TSK Mehmetcik Vakfı,benzin_istasyonu,40.935012,29.328807,1,1,1,1,200
+Kadoil,benzin_istasyonu,41.0232,28.618749,0,1,1,1,200
+Shell Küçükçekmece,benzin_istasyonu,40.986835,28.76993,0,1,1,1,200
+Shell,benzin_istasyonu,41.098707,28.900378,0,1,0,0,200
+Kadoil,benzin_istasyonu,41.080674,28.907279,0,1,1,1,200
+İsimsiz,benzin_istasyonu,41.177516,28.747972,1,1,1,1,200
+İsimsiz,benzin_istasyonu,40.958523,29.214818,0,1,1,1,200
+Shell,benzin_istasyonu,41.053873,28.866472,0,1,0,0,200
+BP,benzin_istasyonu,41.056246,28.87565,0,1,0,0,200
+Petrol Ofisi,benzin_istasyonu,41.014516,28.768116,1,0,0,0,200
+Saraykur AVM,avm,41.039012,28.876384,0,1,0,0,200
+SOCAR,benzin_istasyonu,41.247854,28.752121,1,1,1,1,200
+İsimsiz,benzin_istasyonu,40.857701,29.394136,1,1,1,1,200
+İsimsiz,benzin_istasyonu,41.203428,28.75986,1,0,0,0,200
+Petrol Ofisi,benzin_istasyonu,40.869084,29.334768,1,1,1,1,200
+Metropol AVM,avm,40.824879,29.416503,0,1,1,1,200
+Dubai AVM,avm,40.828076,29.419523,0,1,1,1,200
+Shell,benzin_istasyonu,41.069131,28.810814,1,0,0,0,200
+Sunpet,benzin_istasyonu,41.231849,28.599661,1,1,1,1,200
+İSPARK Gaziosmanpaşa Zemin Altı Otoparkı,otopark,41.079231,28.885384,0,1,0,0,200
+İsimsiz,benzin_istasyonu,40.826143,29.41729,1,1,1,1,200
+Petrol Ofisi,benzin_istasyonu,40.880782,29.249965,0,1,0,0,200
+Shell,benzin_istasyonu,41.034069,28.896999,1,0,0,0,200
+Petrol Ofisi,benzin_istasyonu,41.042623,28.895966,0,1,1,1,200
+BP,benzin_istasyonu,41.039174,28.917302,0,1,0,0,200
+BP,benzin_istasyonu,41.04616,28.915449,1,0,0,0,200
+Aytemiz,benzin_istasyonu,41.058127,28.906281,0,1,1,1,200
+BP,benzin_istasyonu,41.050103,28.899812,0,1,0,0,200
+BP,benzin_istasyonu,41.055726,28.896849,0,1,0,0,200
+Aytemiz,benzin_istasyonu,41.089917,28.883108,0,1,0,0,200
+Shell,benzin_istasyonu,41.091292,28.884312,0,0,1,1,200
+Opet,benzin_istasyonu,41.080826,28.893359,1,0,0,0,200
+Shell,benzin_istasyonu,41.070032,28.906599,0,1,0,0,200
+Shell,benzin_istasyonu,41.082509,28.916744,0,1,0,0,200
+Opet,benzin_istasyonu,41.079495,28.930441,0,0,1,1,200
+Petrol Ofisi,benzin_istasyonu,41.083701,28.909015,0,1,1,1,200
+Total,benzin_istasyonu,41.06933,28.933148,0,1,0,0,200
+Opet,benzin_istasyonu,41.081552,28.896125,1,1,1,1,200
+Opet,benzin_istasyonu,41.086945,28.950463,1,1,1,1,200
+İsimsiz,benzin_istasyonu,40.831939,29.426566,1,0,1,1,200
+Shell,benzin_istasyonu,40.838749,29.40803,1,1,1,1,200
+İsimsiz,benzin_istasyonu,40.854094,29.394338,0,0,1,1,200
+Aytemiz,benzin_istasyonu,41.029353,28.682598,0,0,1,1,200
+Shell,benzin_istasyonu,41.032162,28.681943,1,1,1,1,200
+Shell,benzin_istasyonu,41.031956,28.674315,0,0,1,1,200
+Opet,benzin_istasyonu,41.051007,28.687737,1,1,1,1,200
+Turkish Petrol,benzin_istasyonu,41.277096,28.612456,1,0,0,0,200
+Total,benzin_istasyonu,41.245024,28.701485,1,1,1,1,200
+Total,benzin_istasyonu,41.243545,28.704075,1,1,1,1,200
+Petrol Ofisi,benzin_istasyonu,41.179233,28.884008,0,1,0,0,200
+Shell,benzin_istasyonu,41.156003,29.035756,1,0,1,1,200
+BP,benzin_istasyonu,41.095074,28.895903,0,1,0,0,200
+Neonya Meydan Alışveriş Merkezi,avm,41.014596,29.245716,1,0,1,1,200
+Marmara Üniversitesi Teknoloji Fakültesi,universite,40.959025,29.135431,1,1,0,0,200
+Marmara Üniversitesi İşletme Fakültesi,universite,40.963698,29.135322,0,0,1,1,200
+İsimsiz,benzin_istasyonu,41.083835,28.948853,1,1,1,1,200
+Shell,benzin_istasyonu,41.101354,28.965951,1,0,1,1,200
+İsimsiz,benzin_istasyonu,41.080745,28.894156,0,0,1,1,200
+Bağcılar İşitme Engelli Rehabilitasyon Merkezi,hastane,41.025423,28.848752,1,0,0,0,200
+Özel Belde Tıp Merkezi,hastane,41.056701,28.915342,0,1,0,0,200
+Petrol Ofisi,benzin_istasyonu,41.129753,28.837779,1,1,1,1,200
+Necmettin Erbakan Kültür Merkezi Otoparkı,otopark,40.81529,29.36731,1,1,1,1,200
+Gaziosmanpaşa Meydanı ve Yaşam Merkezi Zemin Altı Otoparkı,otopark,41.060963,28.908553,0,1,0,0,200
+Adapark Katlı Otoparkı,otopark,41.06408,28.887155,0,1,0,0,200
+Hürriyet Mahallesi Zeminaltı Otoparkı,otopark,41.07103,28.894858,1,1,1,1,200
+Denizköşkler Toplantı ve Davet Salonu Açık Otoparkı,otopark,40.974564,28.74337,0,1,1,1,200
+Purple Car Park,otopark,41.258013,28.74411,0,0,1,1,200
+Turquoise Car Park,otopark,41.258032,28.745633,0,0,1,1,200
+Red Car Park,otopark,41.258013,28.741116,0,1,1,1,200
+Blue Car Park,otopark,41.258,28.739589,1,1,1,1,200
+Yellow Car Park,otopark,41.257956,28.742697,1,0,0,0,200
+İsimsiz,hastane,41.028695,28.668366,0,1,0,0,200
+Psikiyatri Acil,hastane,40.98758,28.862376,1,0,0,0,200
